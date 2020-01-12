@@ -1,5 +1,3 @@
-# Omnipod Eros testing
-
 **IMPORTANT: Please don't use the Omnipod code for treating your diabetes yet. At the moment the code is experimental and should be used only for testing (and NOT for running on a living person (or animal)).**
 
 ## Current test version
