@@ -5,8 +5,9 @@
 ## Current test version
 The current test version is 0.1, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1
 ### Known issues and workarounds
+Please review these known issues and workarounds. There is no need to report these issues as we are aware of them. We will look into fixing these in later test versions.
 - On startup, the Overview tab will show a yellow warning saying that the pump is suspended. Please click on the Omnipod tab and then return to the Overview tab to make this message disappear.
-- In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do.** Only use the buttons to navigate. We will remove swiping in a future test version.
+- In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do.** Only use the buttons to navigate.
 - Sometimes AAPS will lose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please forcefully close the application through the Android settings or reboot your phone.
 
 ## FAQ
