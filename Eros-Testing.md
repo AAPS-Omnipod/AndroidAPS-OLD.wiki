@@ -18,7 +18,7 @@ Most of the communication happens in our [Gitter room](https://gitter.im/AAPS-Om
 ### How should I report issues?
 Please do not report issues in Github. Instead, use our [Gitter room](https://gitter.im/AAPS-Omnipod/community) to report any issues. Make sure to always provide a log file and screenshots.
 
-### When will be Omnipod plugin released?
+### When will the Omnipod plugin be released in the main version of AAPS?
 Not very soon. If you want more detailed info on open tickets, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/AAPS-Omnipod/AndroidAPS/projects/1 and https://github.com/AAPS-Omnipod/AndroidAPS/projects/2)
 
 ### More FAQs
