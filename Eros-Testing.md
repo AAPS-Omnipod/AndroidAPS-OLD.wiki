@@ -28,12 +28,12 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 ### Prerequisites
 - You will need a [433MHz RileyLink device](https://www.getrileylink.org) with correct firmware (minimal 2.2). This is the default shipped firmware (if you bought the RL recently), so it should work out-of-the-box.
 - If you are an existing AndroidAPS user, please **back up your settings first** and restore these once you have installed our test version of AAPS.
-- **Do not pair RileyLink with your phone through you phone's Bluetooth settings. **. You should do this in AAPS. If you paired your RL through the phone's Bluetooth settings, then AAPS won't be able to find it.
+- **Do not pair RileyLink with your phone through you phone's Bluetooth settings.** You should do this in AAPS. If you paired your RL through the phone's Bluetooth settings, then AAPS won't be able to find it.
 - Disable Auto-rotate on your phone
 ### Installing
 - Install AndroidAps on your phone. You should do so by following [the instructions for building from the AAPS docs](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html), but **use our current test version (shown above) to build with instead of the main (Milos') repository**.
 - **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Update-to-new-version.html?highlight=engineering%20mode).
-- Use the Setup wizard to set up your Omnipod pump
+- Use the Setup wizard to selected Omnipod as your pump. You can then configure your Rileylink.
 - It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
 - In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries, which creates big log files, and data there is not important for Omnipod testing)
 
