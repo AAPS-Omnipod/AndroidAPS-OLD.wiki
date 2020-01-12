@@ -4,6 +4,10 @@
 
 ## Current test version
 The current test version is 0.1, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1
+### Known issues and workarounds
+- On startup, the Overview tab will show a yellow warning saying that the pump is suspended. Please click on the Omnipod tab and then return to the Overview tab to make this message disappear.
+- In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do.** Only use the buttons to navigate. We will remove swiping in a future test version.
+- Sometimes AAPS will lose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please forcefully close the application through the Android settings or reboot your phone.
 
 ## FAQ
 ### Can I use AAPS Omnipod plugin on live person?
@@ -19,7 +23,7 @@ Most of the communication happens in our [Gitter room](https://gitter.im/AAPS-Om
 Please do not report issues in Github. Instead, use our [Gitter room](https://gitter.im/AAPS-Omnipod/community) to report any issues. Make sure to always provide a log file and screenshots.
 
 ### When will the Omnipod plugin be released in the main version of AAPS?
-Not very soon. If you want more detailed info on open tickets, please follow us in gitter room or you can see what we still have left over in Project overview (https://github.com/AAPS-Omnipod/AndroidAPS/projects/1 and https://github.com/AAPS-Omnipod/AndroidAPS/projects/2)
+Not very soon. If you want more detailed info on open tickets, please follow us in gitter room or you can see what we still have left over in our [Github issues](https://github.com/AAPS-Omnipod/AndroidAPS/issues)
 
 ### More FAQs
 If you think we forgot any FAQs, or if you have any improvements for this page, please report that in our [Gitter room](https://gitter.im/AAPS-Omnipod/community) and we'll update it.
