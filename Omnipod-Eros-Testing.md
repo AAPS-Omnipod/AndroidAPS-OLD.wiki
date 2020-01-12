@@ -4,6 +4,7 @@
 The current test version is 0.1, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1
 ### Known issues and workarounds
 Please review these known issues and workarounds. There is no need to report these issues as we are aware of them. We will look into fixing these properly in future test versions.
+- It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
 - On startup, the Overview tab will show a yellow warning saying that the pump is suspended. Please click on the Omnipod tab and then return to the Overview tab to make this message disappear.
 - In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do.** Only use the buttons to navigate.
 - Sometimes AAPS will lose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please forcefully close the application through the Android settings or reboot your phone.
@@ -37,7 +38,6 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 - Install AndroidAps on your phone. You should do so by following [the instructions for building from the AAPS docs](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html), but **use our current test version (shown above) to build with instead of the main (Milos') repository**.
 - **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Update-to-new-version.html?highlight=engineering%20mode).
 - Use the Setup wizard to selected Omnipod as your pump. You can then configure your Rileylink.
-- It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
 - In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries, which creates big log files, and data there is not important for Omnipod testing)
 
 ### Using AAPS with Omnipod
