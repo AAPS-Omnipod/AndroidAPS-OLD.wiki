@@ -36,7 +36,7 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 - Disable Auto-rotate on your phone
 ### Installing
 - Install AndroidAps on your phone. You should do so by following [the instructions for building from the AAPS docs](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html), but **use our current test version (shown above) to build with instead of the main (Milos') repository**.
-- **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** Here are [instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Dev_branch.html#development-branch).
+- **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** as described in [these instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Dev_branch.html#development-branch).
 - Use the Setup wizard to selected Omnipod as your pump. You can then configure your Rileylink.
 - In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries, which creates big log files, and data there is not important for Omnipod testing)
 
