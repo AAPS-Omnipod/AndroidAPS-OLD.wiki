@@ -55,6 +55,5 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 - Pump unreachable alerts threshold is now configurable
 - Added logging for #60: Priming a pod sometimes fails
 - Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
-
 ### [0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1) (current version)
 - First test version
