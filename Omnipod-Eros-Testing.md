@@ -46,7 +46,7 @@ In the Omnipod tab, you will see the status of your Pod. You can use the POD MGM
 You can use the Plugin preferences of the Omnipod tab to configure beeps. We strongly advice to have all beeps enabled in the testing phase.
 
 ## History of test releases
-0.2
+### 0.2
 - Fixed #58: New version available notification frequently pops up
 - Fixed #59: Remove the option to disable pump unreachable alerts
 - Fixed #61: Mismatch of insulin delivery after stopping bolus
@@ -55,5 +55,6 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 - Pump unreachable alerts threshold is now configurable
 - Added logging for #60: Priming a pod sometimes fails
 - Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
-[0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1) (current version)
+
+### [0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1) (current version)
 - First test version
