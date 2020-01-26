@@ -53,6 +53,8 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 - Fixed #62: Expiration reminders don't match PDM
 - Fixed #63: Fix for strange cancel delivery beeps can theoretically break TBR reminder beeps
 - Fixed #65: Reset RileyLink config crashes the app
+- Fixed #67: Refreshing pod status doesn't detect a Pod fault
+- Fixed #76: Incorrect 'Basal values not aligned to hours' notifications
 - Pump unreachable alerts threshold is now configurable
 - Added logging for #60: Priming a pod sometimes fails
 - Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
