@@ -47,6 +47,7 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 
 ## History of test releases
 ### 0.2
+- Fixed #28: Field "serial number of pump" in RL stats tab has no value
 - Fixed #58: New version available notification frequently pops up
 - Fixed #59: Remove the option to disable pump unreachable alerts
 - Fixed #61: Mismatch of insulin delivery after stopping bolus
