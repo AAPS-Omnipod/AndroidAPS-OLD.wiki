@@ -1,7 +1,7 @@
 **IMPORTANT: Please don't use the Omnipod code for treating your diabetes yet. At the moment the code is experimental and should be used only for testing (and NOT for running on a living person (or animal)).**
 
 ## Current test version
-The current test version is 0.1, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1
+The current test version is 0.2, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2
 ### Known issues and workarounds
 Please review these known issues and workarounds. There is no need to report these issues as we are aware of them. We will look into fixing these properly in future test versions.
 - It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
@@ -46,7 +46,7 @@ In the Omnipod tab, you will see the status of your Pod. You can use the POD MGM
 You can use the Plugin preferences of the Omnipod tab to configure beeps. We strongly advice to have all beeps enabled in the testing phase.
 
 ## History of test releases
-### 0.2
+### [0.2](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2) (current version)
 - Fixed #28: Field "serial number of pump" in RL stats tab has no value
 - Fixed #58: New version available notification frequently pops up
 - Fixed #59: Remove the option to disable pump unreachable alerts
@@ -60,5 +60,5 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 - Added logging for #60: Priming a pod sometimes fails
 - Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
 - Added logging to identify some common user mistakes and help debugging
-### [0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1) (current version)
+### [0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1)
 - First test version
