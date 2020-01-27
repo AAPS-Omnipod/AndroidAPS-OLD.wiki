@@ -3,7 +3,7 @@
 ## Current test version
 The current test version is 0.2, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2
 ### Known issues and workarounds
-There are a few issues that we consider major issues. Please review these issues and corresponding workarounds below. There is no need to report these as we are obviously aware of them. We will look into fixing them properly in future test versions. If you find any other issue, please review all open Github issues before reporting, as there are a few smaller issues that are not in the list below.
+There are a few issues that we consider major issues. Please review these issues and corresponding workarounds below. There is no need to report these as we are obviously aware of them. We will look into fixing them properly in future test versions. **If you find any other issue, please review all open Github issues before reporting, as there are a few smaller issues that are not in the list below.**
 - It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
 - On startup, the Overview tab will show a yellow warning saying that the pump is suspended. Please click on the Omnipod tab and then return to the Overview tab to make this message disappear. Likewise, you can sometimes incorrectly get a 'No active pod' notification, which you can make disappear in the same manner.
 - In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do.** Only use the buttons to navigate.
