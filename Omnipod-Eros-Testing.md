@@ -4,6 +4,7 @@
 The current test version is 0.2, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2
 
 ### List of Eros test setups
+If you are testing, please enter your test setup here, just so that we know on what its being tested...
 https://docs.google.com/spreadsheets/d/1eNtXAWwrdVtDvsvXaR_72wgT9ICjZPNEBq8DbitCv_4/edit#gid=0
 
 ### Known 'major' issues and workarounds
