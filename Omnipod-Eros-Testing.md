@@ -2,6 +2,10 @@
 
 ## Current test version
 The current test version is 0.2, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2
+
+### List of Eros test setups
+https://docs.google.com/spreadsheets/d/1eNtXAWwrdVtDvsvXaR_72wgT9ICjZPNEBq8DbitCv_4/edit#gid=0
+
 ### Known 'major' issues and workarounds
 There are a few issues that we consider major issues. Please review these issues and corresponding workarounds below. There is no need to report these as we are obviously aware of them. We will look into fixing them properly in future test versions. **If you find any other issue, please review all open Github issues before reporting, as there are a few smaller issues that are not in the list below.**
 - It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
