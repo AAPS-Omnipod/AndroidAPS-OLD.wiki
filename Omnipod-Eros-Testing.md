@@ -22,7 +22,7 @@ NO. We are still in development, which makes this plugin unreliable.
 Please follow the Setup instructions below.
 
 ### How can I communicate with the developers?
-Most of the communication happens in our Discord room (we had this [Gitter room](https://gitter.im/AAPS-Omnipod/community), but because of issues we abandoned it. You can use this invite to join Discord room (omnipod-eros-testers) on WeAreNotWaiting discord server - [Invite - https://discord.gg/NhEUtzr](https://discord.gg/NhEUtzr)
+Most of the communication happens in our Discord room (we had this [Gitter room](https://gitter.im/AAPS-Omnipod/community) before, but because of issues on certain mobile clients we abandoned it). You can use this invite to join Discord room (omnipod-eros-testers) on WeAreNotWaiting discord server - [Invite - https://discord.gg/NhEUtzr](https://discord.gg/NhEUtzr)
 
 ### How should I report issues?
 Issues are reported on [Github issues](https://github.com/AAPS-Omnipod/AndroidAPS/issues). Before you add another issue, please take the time to look over all issues and see if one of them is for your issue. If that is so please just add comments and logs (and snapshots if it is an UI issue) to existing issue. If your problem is something new (please also look at closed issues), please open new ticket.
