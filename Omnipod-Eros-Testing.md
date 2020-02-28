@@ -22,10 +22,10 @@ NO. We are still in development, which makes this plugin unreliable.
 Please follow the Setup instructions below.
 
 ### How can I communicate with the developers?
-Most of the communication happens in our [Gitter room](https://gitter.im/AAPS-Omnipod/community).
+Most of the communication happens in our Discord room (we had this [Gitter room](https://gitter.im/AAPS-Omnipod/community), but because of issues we abandoned it. You can use this invite to join Discord room (omnipod-eros-testers) on WeAreNotWaiting discord server - [Invite - https://discord.gg/NhEUtzr](https://discord.gg/NhEUtzr)
 
 ### How should I report issues?
-Please do not report issues in Github. Instead, use our [Gitter room](https://gitter.im/AAPS-Omnipod/community) to report any issues. **Make sure to always provide a log file, or screenshots in case of a UI issue.** Without logs or screenshots, it is usually impossible for us to figure out what's happening.
+Issues are reported on [Github issues](https://github.com/AAPS-Omnipod/AndroidAPS/issues). Before you add another issue, please take the time to look over all issues and see if one of them is for your issue. If that is so please just add comments and logs (and snapshots if it is an UI issue) to existing issue. If your problem is something new (please also look at closed issues), please open new ticket.
 
 ### When will the Omnipod plugin be released in the main version of AAPS?
 Not very soon. If you want more detailed info on open tickets, please follow us in gitter room or you can see what we still have left over in our [Github issues](https://github.com/AAPS-Omnipod/AndroidAPS/issues).
@@ -38,7 +38,7 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 - You will need a [433MHz RileyLink device](https://www.getrileylink.org) with correct firmware (minimal 2.2). This is the default shipped firmware (if you bought the RL recently), so it should work out-of-the-box.
 - If you are an existing AndroidAPS user, please **back up your settings first** and restore these once you have installed our test version of AAPS.
 - **Do not pair RileyLink with your phone through you phone's Bluetooth settings.** You should do this in AAPS. If you paired your RL through the phone's Bluetooth settings, then AAPS won't be able to find it.
-- Disable Auto-rotate on your phone
+- **Disable Auto-rotate on your phone**
 ### Installing
 - Install AndroidAps on your phone. You should do so by following [the instructions for building from the AAPS docs](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html), but **use our current test version (shown above) to build with instead of the main (Milos') repository**.
 - **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** as described in [these instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Dev_branch.html#development-branch).
