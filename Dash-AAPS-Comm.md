@@ -8,8 +8,8 @@ We have at the moment 3 pieces:
 
 2. Few classes imported from AAPS, including class info.nightscout.androidaps.plugins.pump.omnipod_dash.comm.OmnipodDashCommunicationManager which connects ui with official code (PodCommManager)
 
-3. Extracted comm code with binary files that encodes/decodes communication
-This is extracted code from apk. 
+3. Extracted comm code with binary file (that encodes/decodes communication)
+
 
 
 # Plan of work
@@ -17,8 +17,8 @@ This is extracted code from apk.
 Phase 1: Get points 1,2,3 working together so that we can see the logs what is happening. 
 *Status:*
 - UI works, but commands at the moments are fake (don't connect to OmnipodDashCommunicationManager)
-- OmnipodDashCommunicationManager: just few methods implemented
-- Extracted code not really working
+- OmnipodDashCommunicationManager: just few methods implemented (we need to start with implementation of initPod, deactivatePod, getPodStatus and setBasalProfile)
+- Extracted code: not really working
 
 Phase 2: With help of acquired logs start working on own solution, for now still using provided binary file
 
