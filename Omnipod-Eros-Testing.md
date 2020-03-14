@@ -51,7 +51,21 @@ In the Omnipod tab, you will see the status of your Pod. You can use the POD MGM
 You can use the Plugin preferences of the Omnipod tab to configure beeps. We strongly advice to have all beeps enabled in the testing phase.
 
 ## History of test releases
-### [0.2](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2) (current version)
+### [0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3) (current version)
+- Fixed #100: Tbr is set to 0 by either internal driver or by user but in pod history when refreshed immediately after tbr is set, it shows other values
+- Fixed #94: Wrong ui wording in pod stats page
+- Fixed #80: Screen layout caps text area while executing Pod de-activation
+- Fixed #77: Last connection in Omnipod tab incorrectly updated to 'Now' when communication fails
+- Fixed #71: Bolus administered does not show in increments of 0.05
+- Fixed #69: Filter selection on the Pod History view is not working
+- Fixed #68: POD Tab shows impossible basal rate
+- Fixed #66: Init Pod & Deactivate Pod buttons are enabled when RileyLink is not initialized yet
+- Fixed #51: Text in deactivate isn't completely visible
+- Fixed #15: On start, Pod status is wrong in overview page and Omnipod tab
+- Added logging to debug problem with #102
+- Added setting to disable Timezone/DST time switch (enabled by default)
+
+### [0.2](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2)
 - Fixed #28: Field "serial number of pump" in RL stats tab has no value
 - Fixed #58: New version available notification frequently pops up
 - Fixed #59: Remove the option to disable pump unreachable alerts
@@ -65,5 +79,6 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 - Added logging for #60: Priming a pod sometimes fails
 - Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
 - Added logging to identify some common user mistakes and help debugging
+
 ### [0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1)
 - First test version
