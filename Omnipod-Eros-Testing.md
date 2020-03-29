@@ -50,7 +50,7 @@ When you followed the Setup instructions, you should have an 'Omnipod' tab in AA
 In the Omnipod tab, you will see the status of your Pod. You can use the POD MGMT button in the bottom of this tab to set up a new Pod or to deactivate it. It also has a 'History' option, where you can review all commands that are sent to the pod.
 You can use the Plugin preferences of the Omnipod tab to configure beeps. We strongly advice to have all beeps enabled in the testing phase.
 
-##What to do if I loose connection to RileyLink and/or Pod
+## What to do if I loose connection to RileyLink and/or Pod
 1. Disable Bluetooth, wait 10s and enable it again. This will force reconnecting to RileyLink (won't work on Samsung with 9.x or 10.x Android)
 2. Reset RileyLink (turn off wait 10s and turn on), after you do that do not forget to run "Reset RileyLink Config" action
 3. Try 3 and 2 together (you don't need to call the action)
