@@ -1,7 +1,7 @@
 **IMPORTANT: Please don't use the Omnipod code for treating your diabetes yet. At the moment the code is experimental and should be used only for testing (and NOT for running on a living person (or animal)).**
 
 ## Current test version
-The current test version is 0.3, which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3
+The current test version is 0.3 (based on AAPS 2.6), which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3
 
 ### List of Eros test setups
 If you are testing, please enter your test setup here, just so that we know on what its being tested...
