@@ -62,6 +62,7 @@ You can use the Plugin preferences of the Omnipod tab to configure beeps. We str
 
 ## History of test releases
 ### [0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3) (current version)
+- AndroidAPS Version: 2.6 
 - Fixed #100: Tbr is set to 0 by either internal driver or by user but in pod history when refreshed immediately after tbr is set, it shows other values
 - Fixed #94: Wrong ui wording in pod stats page
 - Fixed #80: Screen layout caps text area while executing Pod de-activation
