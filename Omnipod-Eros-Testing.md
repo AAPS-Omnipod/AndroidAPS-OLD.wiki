@@ -46,7 +46,7 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 - Install AndroidAps on your phone. You should do so by following [the instructions for building from the AAPS docs](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html), but **use our current test version (shown above) to build with instead of the main (Milos') repository**.
 - **Enable engineering mode on AAPS (This will make Omnipod option visible in Pumps)** as described in [these instructions](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Dev_branch.html#development-branch).
 - Use the Setup wizard to selected Omnipod as your pump. You can then configure your Rileylink.
-- In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries, which creates big log files, and data there is not important for Omnipod testing)
+- In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries, which creates big log files, and data there is not important for Omnipod testing), **and enable PUMP, PUMPCOMM, PUMPBTCOMM**
 
 ### Using AAPS with Omnipod
 When you followed the Setup instructions, you should have an 'Omnipod' tab in AAPS. It might take a few minutes for this tab to become visible.
